@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zajiaqi3.github.io/wangzuixinru/sitemap.xml
